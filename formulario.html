@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="formulario.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main id="containner-main">
+      <h1 id="titulo">Formulário</h1>
+      <form action="" method="get">
+        <label for="text"
+          >Nome:<br />
+          <input type="text" id="name" class="formatlabel" />
+        </label>
+        <label for="text"
+          >Sobrenome:<br />
+          <input type="text" id="sobrenome" class="formatlabel" />
+        </label>
+        <label for="email"
+          >E-mail:<br />
+          <input type="email" id="email" class="formatlabel" />
+        </label>
+        <label for="date"
+          >Data de Nascimento<br />
+          <input type="date" id="datnasce" class="formatlabel" />
+        </label>
+        <label for="text"
+          >Sexo:<br />
+          <select name="sexo" id="sexo" class="formatlabel">
+            <option value="m">Masculino</option>
+            <option value="f">Feminino</option>
+            <option value="n">não informar</option>
+          </select>
+        </label>
+        <label for="texarea"
+          >Descreva suas expectativas com a plataforma:<br />
+          <textarea name="descricao" id="desc" class="formatlabel"></textarea>
+        </label>
+        <label for="checkbox">
+          <input type="checkbox" /> Eu declaro que li e aceito os
+          <a href="">Termos de uso.</a>
+        </label>
+
+        <input
+          type="button"
+          value="Fazer cadastro"
+          id="button"
+          class="formatlabel"
+        />
+      </form>
+    </main>
+  </body>
+</html>

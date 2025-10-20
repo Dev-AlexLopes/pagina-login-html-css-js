@@ -1,0 +1,31 @@
+body {
+  background-color: rgb(202, 204, 220);
+}
+header {
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  text-align: center;
+}
+
+th {
+  border: 1px solid #aaa; /* Adiciona uma borda sólida preta de 1 pixel */
+  border-radius: 3px;
+  background-color: #aaa;
+}
+td {
+  border: 1px solid #eeeeeea8; /* Adiciona uma borda sólida preta de 1 pixel */
+  border-radius: 2px;
+  background-color: #eeeeeea8;
+}
+
+td:hover {
+  background-color: #aaaaaa6c;
+}
+
+#table-main {
+  width: 600px;
+  margin: auto; /* Centraliza a tabela */
+}
